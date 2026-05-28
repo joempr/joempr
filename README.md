@@ -40,7 +40,7 @@ Passionate about building things that matter
 ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
 
 **Backend & Database**
 
@@ -64,14 +64,13 @@ Passionate about building things that matter
 
 <div align="center">
 
-![joempr's GitHub Stats](https://github-readme-stats.vercel.app/api?username=joempr&show_icons=true&theme=github_dark&hide_border=true&count_private=true&cache_seconds=1800)
+[![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joempr&theme=github_dark)](https://github.com/joempr)
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=joempr&theme=github-dark-blue&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=joempr&layout=compact&theme=github_dark&hide_border=true&cache_seconds=1800)
+[![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=joempr&theme=github_dark)](https://github.com/joempr)
+&nbsp;
+[![Most Commits](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=joempr&theme=github_dark)](https://github.com/joempr)
 
 </div>
-
 
 ---
 
